@@ -4,6 +4,7 @@ CloudCompare
 Homepage: https://cloudcompare.org
 
 [![GitHub release](https://img.shields.io/github/release/cloudcompare/trunk.svg)](https://github.com/cloudcompare/trunk/releases)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FFlo-fro%2FCloudCompare.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FFlo-fro%2FCloudCompare?ref=badge_shield)
 
 [![Build](https://github.com/CloudCompare/CloudCompare/workflows/Build/badge.svg?branch=master)](https://github.com/CloudCompare/CloudCompare/actions?query=workflow%3ABuild+branch%3Amaster)
 
@@ -68,3 +69,7 @@ If you want to help us in another way, you can make donations via <a href='https
 
 Thanks!
 
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FFlo-fro%2FCloudCompare.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FFlo-fro%2FCloudCompare?ref=badge_large)
